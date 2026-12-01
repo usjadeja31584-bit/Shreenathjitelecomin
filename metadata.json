@@ -1,0 +1,6 @@
+{
+  "name": "Shreenathji Telecom — Gondal Mobile Showroom",
+  "description": "Shreenathji Telecom (શ્રીનાથજી ટેલિકોમ) at Vikramsinhji Complex, Mahadev Bari, Gondal, Gujarat. Latest smartphones with live demo, 0% EMI, exchange offers, original accessories, and fast mobile repairing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
